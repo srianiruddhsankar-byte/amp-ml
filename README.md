@@ -2,6 +2,8 @@
 
 Predicts whether a peptide is **active or inactive against *Escherichia coli*** using only features computed from its amino-acid sequence.
 
+Built as a project for my AI & ML minor.
+
 Antimicrobial peptides (AMPs) are a promising alternative to conventional antibiotics. Screening them in the lab is slow, so a quick sequence-based filter helps decide which candidates are worth testing.
 
 ## What the notebook does
